@@ -1,0 +1,38 @@
+import type { Flashcard } from '../types';
+
+const c = (id: string, notion: string, front: string, back: string): Flashcard => ({ id, chapter: 'histoire', notion, front, back });
+
+export const cardsHistoire: Flashcard[] = [
+  c('kh01', 'mercantilistes', 'Mercantilistes : d’où vient la richesse d’une nation ?', 'Des métaux précieux accumulés (or, argent), d’une population nombreuse et de l’action de l’État en faveur du commerce extérieur. Règle : exporter au maximum, importer au minimum.'),
+  c('kh02', 'mercantilistes', 'Décris le mécanisme mercantiliste.', 'Barrières douanières → moins d’importations. Soutien aux manufactures → plus d’exportations. Excédent commercial → accumulation d’or dans les caisses de l’État.'),
+  c('kh03', 'mercantilistes', 'Quelle idée retient-on de Jean Bodin (1530) ?', 'Plus de monnaie en circulation peut entraîner une hausse des prix.'),
+  c('kh04', 'physiocrates', 'Physiocrates : source de la richesse et rôle de l’État ?', 'La terre et l’agriculture sont les seules sources de richesse (surplus). L’État doit « laisser faire, laisser passer » : marché libre, ordre naturel.'),
+  c('kh05', 'physiocrates', 'Quelles sont les trois classes du Tableau économique de Quesnay ?', 'Classe productive (agriculteurs) : crée le surplus. Propriétaires (souverain, seigneurs) : le reçoivent. Classe stérile (artisans, commerçants) : ne crée pas de surplus.'),
+  c('kh06', 'physiocrates', 'Qu’est-ce que le Tableau économique ?', 'La représentation, par François Quesnay (1694-1774), de la circulation des biens et de la monnaie entre les trois classes, sous forme de circuit économique.'),
+  c('kh07', 'smith', 'Explique la main invisible d’Adam Smith.', 'Chacun recherche son intérêt personnel → la concurrence et les prix se régulent sur le marché → les besoins collectifs sont satisfaits. Le marché s’autorégule et conduit à l’intérêt général.'),
+  c('kh08', 'smith', 'Division du travail : définition et exemple ?', 'Chaque travailleur se spécialise dans une tâche, ce qui augmente fortement la productivité. Exemple : la manufacture d’épingles.'),
+  c('kh09', 'smith', 'Qu’est-ce que la valeur-travail ?', 'La valeur d’un bien dépend du travail nécessaire à sa production. La richesse vient du travail de la nation, pas de l’or stocké (Smith, puis Ricardo et Marx).'),
+  c('kh10', 'ricardo', 'Qu’est-ce qu’un avantage comparatif (Ricardo) ?', 'Chaque pays a intérêt à se spécialiser là où il est le plus efficace, ou le moins mauvais, par rapport aux autres, puis à échanger librement.'),
+  c('kh11', 'ricardo', 'Pourquoi le commerce est-il un « jeu à somme positive » selon Ricardo ?', 'La spécialisation augmente la production mondiale : tous les pays participants s’enrichissent. Exemple : l’Angleterre produit du drap, le Portugal du vin.'),
+  c('kh12', 'ricardo', 'Qu’est-ce que l’état stationnaire de Ricardo ?', 'À long terme, les rendements décroissants (on cultive des terres de moins en moins fertiles) font baisser la productivité agricole et finissent par arrêter la croissance.'),
+  c('kh13', 'marx', 'Qu’est-ce que la plus-value chez Marx ? Donne l’exemple chiffré.', 'La différence entre la valeur créée par l’ouvrier et son salaire. Valeur créée 100 €, salaire 30 € → plus-value de 70 € accaparée par le capitaliste : c’est l’exploitation.'),
+  c('kh14', 'marx', 'Qu’est-ce que la lutte des classes ?', 'Pour Marx, l’histoire est une confrontation entre la bourgeoisie (propriétaire des moyens de production) et le prolétariat (qui ne possède que sa force de travail).'),
+  c('kh15', 'marx', 'Pourquoi le taux de profit baisse-t-il selon Marx ?', 'La mécanisation remplace les travailleurs ; or seul le travail humain crée de la valeur. À long terme, le taux de profit diminue.'),
+  c('kh16', 'neoclassiques', 'Qu’est-ce que l’homo economicus ?', 'L’individu des néoclassiques : parfaitement rationnel, égoïste, qui cherche à maximiser sa satisfaction (son utilité).'),
+  c('kh17', 'neoclassiques', 'Qu’est-ce que l’utilité marginale ?', 'La satisfaction apportée par la dernière unité consommée. Pour les néoclassiques, c’est elle qui fait la valeur d’un bien.'),
+  c('kh18', 'neoclassiques', 'Selon les néoclassiques, que se passe-t-il si les prix sont parfaitement flexibles ?', 'Calcul à la marge + prix flexibles → tous les marchés s’équilibrent (équilibre général) : plein emploi et absence de gaspillage.'),
+  c('kh19', 'hayek', 'Que signifie « ordre spontané » chez Hayek ?', 'Le marché s’auto-organise sans que personne ne l’ait conçu, et mieux que n’importe quel planificateur.'),
+  c('kh20', 'hayek', 'Pourquoi les prix sont-ils des signaux selon Hayek ?', 'Ils résument des millions d’informations dispersées (rareté, goûts, coûts) qu’aucun État ne peut rassembler.'),
+  c('kh21', 'hayek', 'Quel est l’effet pervers de l’intervention publique selon Hayek ?', 'Prix fixés ou monnaie injectée → signaux faussés → mauvais investissements → crise économique et perte des libertés (La route de la servitude).'),
+  c('kh22', 'keynes', 'Qu’est-ce que la demande effective (Keynes) ?', 'La demande anticipée par les entreprises (consommation + investissement). Elle détermine la production, donc l’emploi.'),
+  c('kh23', 'keynes', 'Qu’est-ce que l’équilibre de sous-emploi ?', 'Une situation durable où le marché reste bloqué avec un chômage de masse, sans se corriger de lui-même.'),
+  c('kh24', 'keynes', 'Explique le multiplicateur keynésien.', 'L’État dépense (déficit volontaire) → les revenus augmentent → la consommation augmente → les entreprises produisent et embauchent → la croissance revient. En complément : k = 1 ÷ (1 − c).'),
+  c('kh25', 'schumpeter', 'Qu’est-ce que la destruction créatrice ?', 'Le processus permanent par lequel les innovations remplacent et détruisent les anciennes activités, tout en en créant de nouvelles. Exemple : le smartphone et l’appareil photo.'),
+  c('kh26', 'schumpeter', 'Quel est le rôle de l’entrepreneur chez Schumpeter ?', 'C’est le moteur de l’économie : audacieux, il prend des risques pour imposer une innovation de rupture.'),
+  c('kh27', 'schumpeter', 'Pourquoi l’économie évolue-t-elle par cycles selon Schumpeter ?', 'Les innovations majeures arrivent en grappes (par vagues), ce qui génère des cycles longs de croissance et de crise.'),
+  c('kh28', 'croissance-endogene', 'Qu’est-ce qu’une croissance endogène ?', 'Une croissance produite par l’économie elle-même, qui s’auto-entretient grâce aux investissements en capital humain, technologique et public.'),
+  c('kh29', 'croissance-endogene', 'Quels sont les trois capitaux de la croissance endogène ?', 'Humain (éducation), technologique (recherche et développement), public (infrastructures).'),
+  c('kh30', 'croissance-endogene', 'Pourquoi les externalités positives justifient-elles l’intervention de l’État ?', 'L’investissement d’un acteur (recherche, éducation) profite gratuitement à toute la société ; le privé y investit trop peu, l’État doit donc le financer.'),
+  c('kh31', 'neoclassiques', 'Valeur-travail ou valeur-utilité : qui défend quoi ?', 'Valeur-travail : Smith, Ricardo, Marx. Valeur-utilité (utilité marginale) : les néoclassiques.'),
+  c('kh32', 'hayek', 'Keynes ou Hayek : qui veut l’intervention de l’État ?', 'Keynes : l’État doit relancer la demande en période de crise. Hayek : l’intervention fausse les prix et menace les libertés.'),
+];

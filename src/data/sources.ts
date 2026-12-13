@@ -1,0 +1,122 @@
+import type { Divergence, SourceDoc } from './types';
+
+export const sourceDocs: SourceDoc[] = [
+  {
+    id: 'crises',
+    title: 'CRISES FINANCIÈRES (dossier, 28 pages)',
+    kind: 'Dossier de documents et questions',
+    usage: 'Chapitre 3 en entier : crises économiques et financières, Amsterdam et la tulipomanie, 1929, 2008, bulles, mimétisme, paniques bancaires, transmission, collatéral, régulation, Bâle, Union bancaire. Les valeurs des graphiques ont été relues une à une.',
+  },
+  {
+    id: 'financement',
+    title: 'FINANCEMENT (dossier L3, 14 pages)',
+    kind: 'Dossier de documents et études de cas',
+    usage: 'Chapitre 2 : capacité et besoin de financement, intérêts, fonds prêtables, taux réel, revenu disponible (Nadège), autofinancement (Najma), financement direct et indirect, Bourse, budget de l’État, relance, effet d’éviction.',
+  },
+  {
+    id: 'hpe',
+    title: 'Histoire de la pensée économique (notes de cours, 6 pages)',
+    kind: 'Notes de cours',
+    usage: 'Chapitre 1 (mercantilistes, physiocrates, Smith, Ricardo) ; schéma du circuit économique ; graphique des fonds prêtables ; notes sur la crise de 1929 et le New Deal ; mentions des effets Giffen et Veblen.',
+  },
+  {
+    id: 'finance',
+    title: 'Finance.pdf (notes de cours, 10 pages)',
+    kind: 'Notes de cours',
+    usage: 'Chapitre 1 complet (de Marx à la croissance endogène), définitions des agents, des revenus et des taux, définitions des crises, correction partielle des cas Nadège et Najma.',
+  },
+  {
+    id: 'fiche',
+    title: 'Fiche de révision (Word)',
+    kind: 'Fiche de synthèse',
+    usage: 'Contrôle de couverture : chaque notion de la fiche figure dans le site (auteurs, financement, crises, régulation, formules).',
+  },
+  {
+    id: 'consigne',
+    title: 'Message du professeur (capture d’écran)',
+    kind: 'Consigne du devoir',
+    usage: 'Structure du site et du mode examen : une question sur les grands auteurs, une sur le financement, une sur les crises économiques et financières.',
+  },
+];
+
+export const divergences: Divergence[] = [
+  {
+    id: 'dj-1920-1929',
+    topic: 'Variation du Dow Jones de 1920 à 1929',
+    where: 'Finance.pdf, question 3',
+    detail: 'Tes notes écrivent « 350 − 100 / 100 = 50 % ». Le calcul correct est (350 − 100) ÷ 100 × 100 = + 250 %.',
+    retenir: 'Environ + 250 % (indice multiplié par 3,5).',
+    fiche: 'crise-1929',
+  },
+  {
+    id: 'dj-1929-1932',
+    topic: 'Variation du Dow Jones de 1929 à 1932-1933',
+    where: 'Finance.pdf, question 3',
+    detail: 'Tes notes écrivent « 50 − 350 / 350 = 85 % » sans signe. Il s’agit d’une baisse.',
+    retenir: 'Environ − 85,7 %.',
+    fiche: 'crise-1929',
+  },
+  {
+    id: 'chomage-1929',
+    topic: 'Taux de chômage américain en 1929',
+    where: 'Notes « Histoire de la pensée économique », page 5',
+    detail: 'Tes notes indiquent « 15 % de chômage en 1929 et 25 % en 1933 ». Le graphique du dossier (document h) montre environ 3 % en 1929 et environ 25 % en 1933. Le chiffre de 15 % correspond plutôt aux années 1930-1931.',
+    retenir: 'Environ 3 % en 1929, environ 25 % en 1933 : + 22 points.',
+    fiche: 'crise-1929',
+  },
+  {
+    id: 'nadege',
+    topic: 'Revenu disponible de Nadège',
+    where: 'Finance.pdf, page 8 ; notes « Histoire de la pensée économique », page 5',
+    detail: 'Les notes contiennent des lignes erronées : « 20 000 + 500 + 140 + 110 − 300 − 200 = 20 250 € », « 243 000 par an », et une épargne de « 10 200 ». Le salaire est de 2 000 € et non 20 000 €.',
+    retenir: '2 250 € par mois, 27 000 € par an, épargne de 10 800 €, capacité de 4 800 €.',
+    fiche: 'revenu-disponible',
+  },
+  {
+    id: 'annee-2022',
+    topic: 'Capacité de financement des ménages « en 2022 »',
+    where: 'Dossier « Financement », document b',
+    detail: 'Les questions 2 et 3 portent sur 2022, mais le graphique de la Banque de France s’arrête en 2021.',
+    retenir: 'En 2021 : ménages en capacité d’environ 115 Md€ ; administrations publiques en besoin d’environ 160 Md€.',
+    fiche: 'capacite-besoin',
+  },
+  {
+    id: 'tableau-agents',
+    topic: 'Tableau des agents (question 1 du document a)',
+    where: 'Dossier « Financement », page 1',
+    detail: 'La question demande d’analyser des « agents économiques suivants », mais le tableau correspondant n’apparaît pas dans le document transmis. Il n’a pas été reconstitué.',
+    retenir: 'L’exercice « Capacité ou besoin de financement » du site reprend la méthode avec des données fictives, signalées comme telles.',
+    fiche: 'capacite-besoin',
+  },
+  {
+    id: 'croissance-3-8',
+    topic: 'Croissance américaine « de 3,8 % » avant 1929',
+    where: 'Finance.pdf et notes « Histoire de la pensée économique »',
+    detail: 'Les deux notes citent 3,8 %, mais la période est incertaine (« entre 1817 et 1927 » dans un cas). Le chiffre n’apparaît pas dans le dossier.',
+    retenir: 'Chiffre à vérifier : il n’est pas utilisé dans les corrections du site.',
+    fiche: 'crise-1929',
+  },
+  {
+    id: 'schumpeter-circulaire',
+    topic: '« Économie circulaire » chez Schumpeter',
+    where: 'Finance.pdf, page 4',
+    detail: 'Les notes indiquent que l’entrepreneur est « le moteur de l’économie circulaire ». Chez Schumpeter, l’entrepreneur rompt le circuit routinier de l’économie ; l’économie circulaire (recyclage) est une notion différente.',
+    retenir: 'L’entrepreneur innovateur est le moteur de l’économie et de ses cycles.',
+    fiche: 'schumpeter',
+  },
+  {
+    id: 'ratio-bale',
+    topic: 'Ratio de 10,5 % dans l’étude de cas bancaire',
+    where: 'Dossier « Crises financières », étude de cas',
+    detail: 'Le dossier ne précise pas quels actifs compter comme « risques ». En comptant tous les actifs (1 000 M€), il manque 25 M€ de fonds propres ; en ne comptant que les crédits (850 M€), il en manque environ 9,25 M€.',
+    retenir: 'Présenter le raisonnement et les deux leviers : plus de fonds propres ou moins d’actifs risqués.',
+    fiche: 'regulation-bale',
+  },
+  {
+    id: 'lectures-graphiques',
+    topic: 'Valeurs lues sur les graphiques',
+    where: 'Dossiers « Crises financières » et « Financement »',
+    detail: 'Les graphiques ne donnent pas toujours de valeurs exactes. Les chiffres du site sont des lectures arrondies (signalées par « environ ») ; les repères tracés sur les graphiques par l’enseignant ont été privilégiés (162 et 105 pour le crédit, 12 000 et 6 000 pour le Dow Jones, 86 et 74 pour la production…).',
+    retenir: 'Dans une copie, écris « environ » et indique le document utilisé.',
+  },
+];
