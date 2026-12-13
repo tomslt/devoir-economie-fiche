@@ -25,6 +25,10 @@ export function Home() {
         </h1>
         <p className="hero-sub">Financement et régulation de l’économie</p>
         <p className="hero-motto">Comprendre les mécanismes. Maîtriser les notions. Réussir le devoir.</p>
+        <Link to="/1h" className="btn btn-primary hero-cta">
+          <Icon name="clock" size={18} />
+          Réviser en 1 heure
+        </Link>
       </section>
 
       <section className="panel progress-panel" aria-labelledby="progress-title">

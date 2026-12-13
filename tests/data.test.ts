@@ -4,7 +4,8 @@ import { qcms } from '../src/data/qcm';
 import { cards } from '../src/data/flashcards';
 import { examQuestions, examQuestionById, sujets } from '../src/data/examens';
 import { exercices } from '../src/data/exercices';
-import { syntheses } from '../src/data/syntheses';
+import { syntheses, syntheseById } from '../src/data/syntheses';
+import { sprint, SPRINT_MINUTES } from '../src/data/sprint';
 import { divergences } from '../src/data/sources';
 import { chapters } from '../src/data/chapters';
 import { FIGURES, parseInline, parseRich } from '../src/lib/rich';
@@ -229,5 +230,23 @@ describe('exercices chiffrés', () => {
 describe('sources', () => {
   it('relient chaque divergence à une fiche existante', () => {
     for (const d of divergences) if (d.fiche) expect(ficheById[d.fiche], d.id).toBeDefined();
+  });
+});
+
+describe('réviser en 1 heure', () => {
+  it('enchaîne des blocs sans trou sur 60 minutes et ne pointe que vers des pages qui existent', () => {
+    expect(sprint[0].from).toBe(0);
+    expect(sprint[sprint.length - 1].to).toBe(SPRINT_MINUTES);
+    for (let i = 1; i < sprint.length; i++) expect(sprint[i].from).toBe(sprint[i - 1].to);
+    for (const b of sprint) {
+      for (const id of b.fiches) expect(ficheById[id], id).toBeDefined();
+      for (const l of b.links) {
+        const syn = l.to.match(/^\/cours\/[a-z]+\/synthese\/(.+)$/);
+        const fic = l.to.match(/^\/cours\/[a-z]+\/([^/]+)$/);
+        if (syn) expect(syntheseById[syn[1]], l.to).toBeDefined();
+        else if (fic) expect(ficheById[fic[1]], l.to).toBeDefined();
+        else throw new Error(`lien inattendu ${l.to}`);
+      }
+    }
   });
 });

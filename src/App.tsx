@@ -11,6 +11,7 @@ import { ExamHome, ExamQuestionPage, ExamSession } from './pages/Exam';
 import { ExpressPage } from './pages/Express';
 import { ProgressPage, ReviewPage, SourcesPage } from './pages/Review';
 import { NotFound } from './pages/NotFound';
+import { SprintPage } from './pages/Sprint';
 
 function Page() {
   const { segments } = useRoute();
@@ -35,6 +36,8 @@ function Page() {
       return <ExamHome />;
     case 'express':
       return <ExpressPage />;
+    case '1h':
+      return <SprintPage />;
     case 'a-revoir':
       return <ReviewPage />;
     case 'progression':
